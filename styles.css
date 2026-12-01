@@ -20,8 +20,8 @@
   --text: #1C1A17;
   --muted: #6B645B;      /* gris chaud, 5.7:1 sur --bg */
   --line: #E8E4DE;
-  --accent: #D25D2B;
-  --accent-hover: #B54B1F;
+  --accent: #E8692F;      /* blanc dessus : 3.2:1, texte large uniquement */
+  --accent-hover: #D25D2B;
   --radius: 14px;
   --container: 1200px;
   --gutter: 20px;
