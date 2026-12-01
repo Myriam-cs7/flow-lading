@@ -166,6 +166,7 @@ a { color: inherit; }
 .hero__text { padding-bottom: 24px; }
 @media (min-width: 900px) { .hero__text { padding-bottom: var(--section); } }
 .hero__grid { display: grid; gap: 56px; }
+.hero__note { margin: -20px 0 28px; font-size: 0.9375rem; color: var(--muted); }
 .quote { margin: 0 0 12px; padding-left: 20px; border-left: 2px solid #E9B49B; }
 .quote blockquote { margin: 0; font-style: italic; font-size: 1.125rem; }
 .quote figcaption { margin-top: 6px; font-size: 0.9375rem; color: var(--muted); }
