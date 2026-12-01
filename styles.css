@@ -182,28 +182,51 @@ a { color: inherit; }
 .portrait picture img { width: 100%; height: auto; display: block; }
 
 /* ---------- Pastilles flottantes ---------- */
+/* Pastilles ovales en verre dépoli qui dérivent doucement, chacune sur sa propre trajectoire. */
 .chip {
   position: absolute; display: grid; place-items: center;
-  width: 54px; height: 54px; border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 10px 28px rgba(28,26,23,.14), 0 2px 6px rgba(28,26,23,.08);
-  animation: float 6s ease-in-out infinite alternate;
+  width: 70px; height: 52px; border-radius: 999px;
+  background: rgba(246, 244, 240, .72);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  backdrop-filter: blur(10px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 0 12px 30px rgba(28,26,23,.16), 0 2px 6px rgba(28,26,23,.08);
+  animation: drift-a 7s ease-in-out infinite;
+  will-change: transform;
 }
-.chip img { width: 56%; height: 56%; object-fit: contain; }
-.chip--2 img { width: 62%; height: 62%; }
+.chip img { width: 46%; height: 62%; object-fit: contain; }
+.chip--2 img { width: 50%; height: 66%; }
 /* Mobile : à l'intérieur du portrait */
-.chip--1 { top: 4%;  right: 8%;  animation-duration: 5.2s; animation-delay: -1.3s; }
-.chip--2 { top: 40%; left: 4%;   animation-duration: 6.8s; animation-delay: -4.1s; }
-.chip--3 { top: 46%; right: 4%;  animation-duration: 7.6s; animation-delay: -2.6s; }
-.chip--4 { bottom: 6%; left: 14%; animation-duration: 5.9s; animation-delay: -5.4s; }
+.chip--1 { top: 3%;   right: 14%; animation-name: drift-a; animation-duration: 7.2s; animation-delay: -1.3s; }
+.chip--2 { top: 44%;  left: 2%;   animation-name: drift-b; animation-duration: 8.4s; animation-delay: -4.1s; }
+.chip--3 { top: 30%;  right: 2%;  animation-name: drift-c; animation-duration: 9.1s; animation-delay: -2.6s; }
+.chip--4 { bottom: 6%; left: 12%; animation-name: drift-b; animation-duration: 7.8s; animation-delay: -6.2s; }
 @media (min-width: 900px) {
-  .chip { width: 80px; height: 80px; }
-  .chip--1 { top: 6%;  right: 2%; }
-  .chip--2 { top: 42%; left: -2%; }
-  .chip--3 { top: 36%; right: -4%; }
-  .chip--4 { bottom: 8%; left: 8%; }
+  .chip { width: 104px; height: 76px; }
+  .chip--1 { top: 5%;   right: 12%; }
+  .chip--2 { top: 48%;  left: -6%; }
+  .chip--3 { top: 30%;  right: 0; }
+  .chip--4 { bottom: 5%; left: 6%; }
 }
-@keyframes float { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+/* Trajectoires en boucle fermée : de petits déplacements en x et y, jamais synchronisés. */
+@keyframes drift-a {
+  0%, 100% { transform: translate(0, 0); }
+  25%      { transform: translate(6px, -8px); }
+  50%      { transform: translate(-3px, -12px); }
+  75%      { transform: translate(-7px, -4px); }
+}
+@keyframes drift-b {
+  0%, 100% { transform: translate(0, 0); }
+  30%      { transform: translate(-6px, 7px); }
+  60%      { transform: translate(5px, 10px); }
+  80%      { transform: translate(7px, 2px); }
+}
+@keyframes drift-c {
+  0%, 100% { transform: translate(0, 0); }
+  20%      { transform: translate(5px, 6px); }
+  55%      { transform: translate(-4px, 11px); }
+  80%      { transform: translate(-8px, 3px); }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
