@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr-FR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow. · Inscriptions en pilote automatique · Myriam Rezgui</title>
+  <meta name="description" content="En 30 jours, un assistant qui répond aux questions de financement depuis votre site et relance les dossiers incomplets à votre place, branché sur vos outils.">
+  <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- 1. NAV -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="wordmark" href="#haut" aria-label="Flow., retour en haut de page">Flow<span class="wordmark__dot">.</span></a>
+      <nav class="nav__links" aria-label="Navigation principale">
+        <a href="#offre">L’offre</a>
+        <a href="#deroule">Comment ça marche</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__right">
+        <a class="btn btn--nav" href="https://calendly.com/cairesolutions">Réserver 15 min</a>
+        <details class="menu">
+          <summary aria-label="Menu"><span class="menu__icon" aria-hidden="true"></span></summary>
+          <nav class="menu__panel" aria-label="Navigation mobile">
+            <a href="#offre">L’offre</a>
+            <a href="#deroule">Comment ça marche</a>
+            <a href="#avis">Avis</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- 2. HERO -->
+    <section class="hero" id="haut">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1>Vos inscriptions en <span class="accent">pilote automatique.</span></h1>
+          <figure class="quote">
+            <blockquote><p>« Des chatbots efficaces qui font gagner un temps fou »</p></blockquote>
+            <figcaption>Avis Google d’un client de mon ancienne agence</figcaption>
+          </figure>
+          <div class="hero__actions">
+            <a class="btn" href="https://calendly.com/cairesolutions">Réserver 15 minutes <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#deroule">Voir comment ça marche</a>
+          </div>
+          <a class="rating" href="https://share.google/LNfGS9671NA6z6R60" target="_blank" rel="noopener noreferrer" aria-label="Lire les avis Google de mon ancienne agence, dans un nouvel onglet">
+            <span class="rating__stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg></span>
+            <strong class="rating__score">5/5</strong>
+            <span class="rating__count">sur 18 avis Google</span>
+            <span class="rating__note">de mon ancienne agence</span>
+          </a>
+        </div>
+
+        <div class="hero__visual">
+          <div class="portrait">
+            <picture>
+              <source srcset="assets/portrait-nb.webp" type="image/webp">
+              <img src="assets/portrait-nb.jpg" alt="Portrait de Myriam Rezgui, en noir et blanc" width="960" height="1200" fetchpriority="high">
+            </picture>
+            <div class="chips" aria-hidden="true">
+              <span class="chip chip--1"><img src="logos/claude-spark.svg" alt=""></span>
+              <span class="chip chip--2"><img src="logos/make-icon.svg" alt=""></span>
+              <span class="chip chip--3"><img src="logos/apify-symbol.svg" alt=""></span>
+              <span class="chip chip--4"><img src="logos/voiceflow-symbol.svg" alt=""></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STATS -->
+    <section class="stats" aria-label="En bref">
+      <div class="container stats__inner">
+        <dl class="stats__figures">
+          <div><dt>pour être en route</dt><dd>30 jours</dd></div>
+          <div><dt>conversations par mois incluses</dt><dd>1 000</dd></div>
+          <div><dt>d’audit pour repérer les goulots</dt><dd>1 h</dd></div>
+        </dl>
+        <div class="stats__tools">
+          <p class="label">Les outils que j’utilise</p>
+          <ul class="tools" role="list">
+            <li><img src="logos/claude-spark.svg" alt="Claude" width="28" height="28"></li>
+            <li><img src="logos/make-icon.svg" alt="Make" width="28" height="28"></li>
+            <li><img src="logos/apify-symbol.svg" alt="Apify" width="28" height="28"></li>
+            <li><img src="logos/voiceflow-symbol.svg" alt="Voiceflow" width="28" height="28"></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROBLEME -->
+    <section class="section" id="probleme" aria-labelledby="probleme-titre">
+      <div class="container">
+        <h2 id="probleme-titre">Les mêmes questions, tous les jours.</h2>
+        <p class="lead">Financement CPF, prise en charge OPCO, dossiers incomplets : ces demandes arrivent par votre site et vos mails, et quelqu’un de votre équipe y répond à la main, souvent plusieurs fois par jour. Chaque dossier doit être poussé un par un.</p>
+      </div>
+    </section>
+
+    <!-- 5. OFFRE -->
+    <section class="section section--line" id="offre" aria-labelledby="offre-titre">
+      <div class="container">
+        <h2 id="offre-titre">Inscriptions en pilote automatique</h2>
+        <p class="lead">En 30 jours, je mets en place un assistant qui répond aux questions de financement depuis votre site et relance les dossiers incomplets à votre place, branché sur vos outils.</p>
+        <dl class="rows">
+          <div class="row"><dt>Audit des goulots <span class="row__meta">(1 h, semaine 1)</span></dt><dd>On repère ensemble où votre équipe perd son temps, et on chiffre le gain.</dd></div>
+          <div class="row"><dt>La mise en route</dt><dd>Un chantier prioritaire livré clé en main en 30 jours : par exemple un assistant qui répond aux questions de financement depuis votre site, ou des relances de dossiers incomplets qui partent toutes seules.</dd></div>
+          <div class="row"><dt>Branchement à vos outils</dt><dd>Relié à votre site, à vos mails et à votre logiciel de gestion de formation quand c’est possible.</dd></div>
+          <div class="row"><dt>Prise en main <span class="row__meta">(1 h)</span> et documentation</dt><dd>Votre équipe apprend à s’en servir et vous gardez le mode d’emploi.</dd></div>
+          <div class="row"><dt>Forfait mensuel tout compris</dt><dd>Outils, IA et hébergement, jusqu’à 1 000 conversations par mois, corrections et un point de 30 minutes par mois. Aucune facture d’outil à gérer.</dd></div>
+          <div class="row"><dt>Vos contenus vous appartiennent</dt><dd>Réponses, documents et scénarios vous sont rendus à la fin de l’engagement.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 6. COMMENT CA MARCHE -->
+    <section class="section section--line" id="deroule" aria-labelledby="deroule-titre">
+      <div class="container">
+        <h2 id="deroule-titre">Comment ça se passe</h2>
+        <ol class="steps">
+          <li class="step"><span class="step__num" aria-hidden="true">1</span><h3>Visio de 15 minutes</h3><p>Vous me montrez comment ça se passe aujourd’hui, je vous dis ce qu’on peut faire et combien ça coûte.</p></li>
+          <li class="step"><span class="step__num" aria-hidden="true">2</span><h3>Audit d’1 h</h3><p>On repère les goulots et on chiffre le gain.</p></li>
+          <li class="step"><span class="step__num" aria-hidden="true">3</span><h3>Mise en route en 30 jours</h3><p>Je mets en place l’assistant et les relances, à partir de la remise de vos accès.</p></li>
+          <li class="step"><span class="step__num" aria-hidden="true">4</span><h3>Prise en main puis suivi</h3><p>Une heure pour former votre équipe, puis un point de 30 minutes par mois.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 7. PRIX ET GARANTIE -->
+    <section class="section section--line" id="prix" aria-labelledby="prix-titre">
+      <div class="container">
+        <h2 id="prix-titre">Un prix clair, une garantie simple.</h2>
+        <div class="pricing">
+          <div class="pricing__main">
+            <p class="price">Mise en place <s><span class="sr-only">au lieu de </span>2&nbsp;500&nbsp;€</s> offerte, en échange d’un engagement de 12&nbsp;mois à 390&nbsp;€ par mois, tout compris.</p>
+            <ul class="terms" role="list">
+              <li><strong>À la signature :</strong> les 3 premiers mois, soit 1&nbsp;170&nbsp;€.</li>
+              <li><strong>Sans engagement :</strong> 2&nbsp;500&nbsp;€ de mise en place, puis 390&nbsp;€ par mois, résiliable chaque mois.</li>
+              <li><strong>Résiliation avant 12 mois :</strong> la mise en place (2&nbsp;500&nbsp;€) devient due.</li>
+            </ul>
+          </div>
+          <aside class="guarantee" aria-label="Garantie">
+            <p class="label">Garantie</p>
+            <p>Votre forfait ne démarre qu’à la mise en route. Si ce n’est pas en route 30 jours après la remise de vos accès, vous arrêtez et je vous rembourse intégralement.</p>
+          </aside>
+        </div>
+        <div class="fine">
+          <p>Prix nets : TVA non applicable, art. 293 B du CGI.</p>
+          <p>Je prends 2 nouveaux organismes par mois.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. AVIS -->
+    <section class="section section--line" id="avis" aria-labelledby="avis-titre">
+      <div class="container">
+        <h2 id="avis-titre">Les avis de mon ancienne agence</h2>
+        <p class="lead">Ils concernent mon ancienne agence d’automatisation, à Aix-en-Provence. Ils sont publics : vous pouvez les lire sur Google.</p>
+        <div class="reviews">
+          <figure class="review">
+            <blockquote><p>« Des chatbots efficaces qui font gagner un temps fou »</p></blockquote>
+            <figcaption>Avis Google</figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote><p>« L’agence m’a permis de mettre en place l’automatisation dédiée au paiement de mes factures client »</p></blockquote>
+            <figcaption>Avis Google</figcaption>
+          </figure>
+        </div>
+        <a class="rating" href="https://share.google/LNfGS9671NA6z6R60" target="_blank" rel="noopener noreferrer" aria-label="Lire les avis Google de mon ancienne agence, dans un nouvel onglet">
+          <span class="rating__stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg></span>
+          <strong class="rating__score">5/5</strong>
+          <span class="rating__count">sur 18 avis Google</span>
+          <span class="rating__note">de mon ancienne agence</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 9. A PROPOS -->
+    <section class="section section--line" id="apropos" aria-labelledby="apropos-titre">
+      <div class="container about">
+        <div class="about__photo">
+          <picture>
+            <source srcset="assets/portrait-couleur.webp" type="image/webp">
+            <img src="assets/portrait-couleur.jpg" alt="Portrait de Myriam Rezgui, en couleur" width="960" height="1200" loading="lazy">
+          </picture>
+        </div>
+        <div class="about__text">
+          <h2 id="apropos-titre">Myriam Rezgui</h2>
+          <p>Je m’appelle Myriam Rezgui. Je conçois des assistants IA et des automatisations sur mesure, avec Make, Apify et Voiceflow. J’ai dirigé une agence d’automatisation à Aix-en-Provence.</p>
+          <p><span class="todo">[À COMPLÉTER : autre élément de crédibilité]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT -->
+    <section class="section section--line" id="contact" aria-labelledby="contact-titre">
+      <div class="container">
+        <h2 id="contact-titre">15 minutes pour voir si ça vous concerne.</h2>
+        <p class="lead">Vous me montrez comment ça se passe chez vous, je vous dis ce qu’on peut faire et combien ça coûte.</p>
+        <a class="btn contact__btn" href="https://calendly.com/cairesolutions">Réserver 15 minutes <span aria-hidden="true">→</span></a>
+        <p class="contact__mail">ou par e-mail : <span class="todo">[CONTACT_EMAIL]</span></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a class="wordmark" href="#haut" aria-label="Flow., retour en haut de page">Flow<span class="wordmark__dot">.</span></a>
+        <a class="rating" href="https://share.google/LNfGS9671NA6z6R60" target="_blank" rel="noopener noreferrer" aria-label="Lire les avis Google de mon ancienne agence, dans un nouvel onglet">
+          <span class="rating__stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg></span>
+          <strong class="rating__score">5/5</strong>
+          <span class="rating__count">sur 18 avis Google</span>
+          <span class="rating__note">de mon ancienne agence</span>
+        </a>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Flow, Myriam Rezgui</p>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="https://calendly.com/cairesolutions">Vous êtes une agence ? Je travaille aussi en marque blanche.</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    // Ferme le menu mobile après un clic sur un lien
+    document.querySelectorAll('.menu__panel a').forEach(function (a) {
+      a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
+    });
+  </script>
+</body>
+</html>
