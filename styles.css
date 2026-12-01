@@ -424,3 +424,7 @@ a { color: inherit; }
 .secure__list { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .secure__list li { padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 0.9375rem; font-weight: 500; }
 @media (min-width: 900px) { .secure { padding: 72px 48px; } }
+
+.tools__more a { font-size: 0.875rem; font-weight: 600; color: var(--text); text-underline-offset: 3px; white-space: nowrap; }
+.connect--client { margin-top: 16px; }
+.pills--mine li { background: var(--text); color: #fff; border-color: var(--text); }
