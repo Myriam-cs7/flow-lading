@@ -271,7 +271,7 @@ a { color: inherit; }
 
 
 /* ---------- Avis ---------- */
-.reviews { display: grid; gap: 16px; margin: 40px 0 20px; }
+.reviews { display: grid; gap: 16px; margin: 40px 0 0; }
 .review { margin: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
 .review blockquote { margin: 0; font-family: var(--font-head); font-weight: 500; font-size: 1.25rem; line-height: 1.4; letter-spacing: -0.01em; }
 .review figcaption { display: grid; line-height: 1.35; padding-top: 18px; border-top: 1px solid var(--line); }
