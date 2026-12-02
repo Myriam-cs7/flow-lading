@@ -235,10 +235,6 @@
           <p class="label">Compatible avec vos outils</p>
           <ul class="pills" role="list"><li>Gmail</li><li>Outlook</li><li>Google Agenda</li><li>Google Sheets</li><li>Excel</li><li>HubSpot</li><li>Slack</li><li>WhatsApp Business</li><li>Calendly</li><li>Pennylane</li><li>Qonto</li><li>Shopify</li><li>WordPress</li></ul>
         </div>
-        <aside class="agency" aria-label="Marque blanche">
-          <p class="agency__text"><strong>Vous êtes une agence ?</strong> Je travaille aussi en marque blanche.</p>
-          <a class="btn btn--ghost agency__btn" href="mailto:hello@myriamflow.fr?subject=Marque%20blanche">hello@myriamflow.fr</a>
-        </aside>
       </div>
     </section>
 
@@ -321,7 +317,10 @@
         <a class="btn contact__btn" href="https://calendly.com/cairesolutions/30min">Réserver mon audit gratuit <span aria-hidden="true">→</span></a>
         <aside class="agency agency--end" aria-label="Marque blanche">
           <p class="agency__text"><strong>Vous êtes une agence ?</strong> Je travaille aussi en marque blanche.</p>
-          <a class="btn btn--ghost agency__btn" href="mailto:hello@myriamflow.fr?subject=Marque%20blanche">hello@myriamflow.fr</a>
+          <div class="agency__action">
+            <a class="btn btn--ghost agency__btn" href="mailto:hello@myriamflow.fr?subject=Marque%20blanche" data-mailto="hello@myriamflow.fr">Contactez-moi</a>
+            <p class="agency__note" role="status" aria-live="polite" hidden></p>
+          </div>
         </aside>
       </div>
     </section>
@@ -333,12 +332,40 @@
         <a class="wordmark" href="#haut" aria-label="Flow., retour en haut de page">Flow<span class="wordmark__dot">.</span></a>
       </div>
       <div class="footer__bottom">
-        <p>© 2026 Flow</p>
+        <p>© 2026-2027 Flow, Myriam Rezgui</p>
         <a href="mentions-legales.html">Mentions légales</a>
       </div>
     </div>
   </footer>
   <script>
+    // « Contactez-moi » : ouvre la messagerie si elle existe, et copie l'adresse dans tous les cas
+    document.querySelectorAll('[data-mailto]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault();
+        var addr = a.getAttribute('data-mailto');
+        var note = a.parentNode.querySelector('.agency__note');
+        function show(copied) {
+          note.textContent = copied ? 'Adresse copiée : ' + addr : 'Écrivez-moi à ' + addr;
+          note.hidden = false;
+        }
+        function fallback() {
+          var t = document.createElement('textarea');
+          t.value = addr; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+          document.body.appendChild(t); t.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (err) {}
+          document.body.removeChild(t);
+          show(ok);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(addr).then(function () { show(true); }, fallback);
+        } else { fallback(); }
+        var f = document.createElement('iframe');
+        f.style.display = 'none'; f.src = a.href;
+        document.body.appendChild(f);
+        setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 3000);
+      });
+    });
     // Ferme le menu mobile après un clic sur un lien
     document.querySelectorAll('.menu__panel a').forEach(function (a) {
       a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });

@@ -381,8 +381,11 @@ a { color: inherit; }
 
 /* ---------- Marque blanche ---------- */
 .agency { margin-top: 56px; display: grid; gap: 20px; align-items: center; padding: 28px; border: 1px solid var(--line); border-left: 2px solid var(--accent); border-radius: var(--radius); }
-.agency__text { font-family: var(--font-head); font-weight: 500; font-size: clamp(1.35rem, 3.2vw, 1.8rem); line-height: 1.25; letter-spacing: -0.02em; }
+.agency__text { text-wrap: balance; font-family: var(--font-head); font-weight: 500; font-size: clamp(1.35rem, 3.2vw, 1.8rem); line-height: 1.25; letter-spacing: -0.02em; }
 .agency__text strong { font-weight: 700; }
-.agency__btn { justify-self: start; min-height: 50px; font-size: 1.05rem; }
+.agency__action { display: grid; gap: 10px; justify-items: start; }
+.agency__btn { min-height: 50px; font-size: 1.05rem; }
+.agency__note { font-size: 0.9375rem; color: var(--muted); user-select: all; }
+.agency__note[hidden] { display: none; }
 .agency--end { margin-top: 72px; }
 @media (min-width: 900px) { .agency { grid-template-columns: 1fr auto; gap: 48px; padding: 34px 40px; } }
