@@ -262,7 +262,7 @@ a { color: inherit; }
 
 .steps { list-style: none; margin: 48px 0 0; padding: 0; display: grid; gap: 32px; }
 .step { border-top: 1px solid var(--line); padding-top: 20px; }
-.step__num { display: block; font-family: var(--font-head); font-weight: 800; font-size: 2rem; line-height: 1; color: var(--muted); margin-bottom: 14px; }
+.step__num { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--accent); color: #fff; font-family: var(--font-head); font-weight: 700; font-size: 1.4rem; line-height: 1; margin-bottom: 16px; }
 .step p { margin-top: 8px; color: var(--muted); }
 @media (min-width: 700px) { .steps { grid-template-columns: repeat(2, 1fr); gap: 40px; } }
 @media (min-width: 1100px) { .steps { grid-template-columns: repeat(4, 1fr); } }
@@ -349,6 +349,8 @@ a { color: inherit; }
 /* ---------- Récompense ---------- */
 .award { display: flex; align-items: flex-start; gap: 12px; margin-top: 10px; font-size: 0.9375rem; line-height: 1.45; max-width: 36em; }
 .award strong { font-weight: 700; }
+.award__more { font-weight: 600; color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; white-space: nowrap; }
+.award__more:hover { text-decoration-thickness: 2px; }
 .award__icon { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #FBE6DC; }
 .award__icon svg { width: 18px; height: 18px; fill: none; stroke: #8A3410; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .award-card { display: flex; gap: 14px; align-items: flex-start; margin-top: 20px; padding: 18px 20px; border: 1px solid var(--line); border-left: 2px solid var(--accent); border-radius: 12px; background: var(--surface); max-width: 34em; }
@@ -370,3 +372,17 @@ a { color: inherit; }
 }
 .faq__item[open] summary::after { content: "\2212"; }
 .faq__item p { padding: 0 44px 22px 0; color: var(--muted); }
+
+/* ---------- Page « Récompense » ---------- */
+.proof { padding: 48px 0 96px; }
+.proof h1 { margin-top: 4px; max-width: 18ch; text-wrap: balance; }
+.proof .lead { max-width: 38em; }
+.proof__grid { display: grid; gap: 28px; margin-top: 40px; }
+.proof figure { margin: 0; }
+.proof figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--line); }
+.proof figcaption { margin-top: 10px; color: var(--muted); font-size: 0.9375rem; }
+.proof__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 48px; }
+@media (min-width: 900px) {
+  .proof { padding-top: 72px; }
+  .proof__grid { grid-template-columns: 0.75fr 1.25fr; gap: 40px; align-items: start; }
+}
