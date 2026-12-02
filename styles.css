@@ -68,6 +68,7 @@ a { color: inherit; }
   font-size: 0.875rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
   color: var(--muted); margin-bottom: 16px;
 }
+.hero__tags { margin-top: 22px; }
 .lead { font-size: 1.125rem; color: var(--text); max-width: 34em; margin-top: 24px; }
 @media (min-width: 900px) { .lead { font-size: 1.25rem; } }
 
@@ -340,8 +341,8 @@ a { color: inherit; }
 /* ---------- Récompense ---------- */
 .award { display: flex; align-items: flex-start; gap: 12px; margin-top: 10px; font-size: 0.9375rem; line-height: 1.45; max-width: 36em; }
 .award strong { font-weight: 700; }
-.award__link { font-weight: 700; color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
-.award__link:hover { color: var(--accent-hover); }
+.award__link { font-weight: 700; color: var(--text); text-decoration: underline; text-decoration-color: var(--text); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.award__link:hover { color: var(--accent-hover); text-decoration-color: var(--text); }
 .award__icon { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #FBE6DC; }
 .award__icon svg { width: 18px; height: 18px; fill: none; stroke: #8A3410; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
