@@ -170,6 +170,7 @@ a { color: inherit; }
 .quote { margin: 0 0 12px; padding-left: 20px; border-left: 2px solid #E9B49B; }
 .quote blockquote { margin: 0; font-style: italic; font-size: 1.125rem; }
 .quote figcaption { margin-top: 6px; font-size: 0.9375rem; color: var(--muted); }
+.quote figcaption strong, .review figcaption strong { color: var(--text); font-weight: 600; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 32px 0 36px; }
 @media (min-width: 900px) {
   .hero { padding-top: 80px; }
