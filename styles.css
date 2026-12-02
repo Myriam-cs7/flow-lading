@@ -180,6 +180,7 @@ a { color: inherit; }
 @media (min-width: 900px) { .hero__visual { padding-left: 72px; } }
 .hero__visual::before { content: ""; position: absolute; left: 0; top: 12%; bottom: 6%; width: 2px; background: var(--accent); }
 .portrait { position: relative; max-width: 560px; margin: 0 auto; }
+.portrait picture { display: block; -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); mask-image: linear-gradient(to bottom, #000 84%, transparent 100%); }
 .portrait picture img { width: 100%; height: auto; display: block; }
 
 /* ---------- Pastilles flottantes ---------- */
@@ -236,7 +237,7 @@ a { color: inherit; }
 
 /* ---------- Essentiel : audit gratuit, 15 jours ---------- */
 /* Mêmes colonnes que le hero : le filet orange de « 15 jours » tombe à la verticale de celui de la photo. */
-.facts { border-top: 1px solid var(--line); padding: 36px 0 var(--section); }
+.facts { padding: 36px 0 var(--section); }
 .facts__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
 .fact { border-left: 2px solid var(--accent); padding-left: 22px; }
 .fact__title { font-family: var(--font-head); font-weight: 800; font-size: clamp(1.7rem, 4vw, 2.6rem); letter-spacing: -0.03em; line-height: 1.1; }
@@ -344,8 +345,6 @@ a { color: inherit; }
 .award__more:hover { text-decoration-thickness: 2px; }
 .award__icon { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #FBE6DC; }
 .award__icon svg { width: 18px; height: 18px; fill: none; stroke: #8A3410; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.award-card { display: flex; gap: 14px; align-items: flex-start; margin-top: 20px; padding: 18px 20px; border: 1px solid var(--line); border-left: 2px solid var(--accent); border-radius: 12px; background: var(--surface); max-width: 34em; }
-.award-card p { margin: 0 !important; }
 .pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .pills li { font-size: 0.875rem; font-weight: 600; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
 
@@ -364,7 +363,19 @@ a { color: inherit; }
 .faq__item[open] summary::after { content: "\2212"; }
 .faq__item p { padding: 0 44px 22px 0; color: var(--muted); }
 
-/* ---------- Page « Récompense » : la photo seule ---------- */
-.proof { padding: 28px var(--gutter) 56px; }
-.proof__figure { margin: 0 auto; width: fit-content; max-width: 100%; }
-.proof__figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(100vh - 68px - 84px); border-radius: 18px; box-shadow: 0 24px 60px rgba(17, 17, 17, .16); }
+/* ---------- Page « Récompense » ---------- */
+.prize { padding: 40px 0 72px; }
+.prize__grid { display: grid; gap: 40px; align-items: center; }
+.prize__text h1 { margin-top: 4px; max-width: 13ch; text-wrap: balance; }
+.prize__text .lead { margin-top: 24px; }
+.prize__text .lead + p { margin-top: 18px; max-width: 34em; color: var(--muted); font-size: 1.0625rem; }
+.prize__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 36px; }
+.prize__visual { margin: 0; display: grid; place-items: center; padding: 36px 24px; border-radius: 28px; background: #F4F4F4; }
+.prize__visual picture { display: block; width: min(100%, 360px); }
+.prize__visual img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 28px 56px -18px rgba(17, 17, 17, .38); }
+@media (min-width: 900px) {
+  .prize { padding: 0; }
+  .prize__grid { grid-template-columns: 1fr 1fr; gap: 80px; min-height: calc(100vh - 68px); padding-top: 40px; padding-bottom: 40px; }
+  .prize__visual { padding: 56px 40px; }
+  .prize__visual picture { width: min(100%, 380px); }
+}
