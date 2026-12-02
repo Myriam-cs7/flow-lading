@@ -340,8 +340,8 @@ a { color: inherit; }
 /* ---------- Récompense ---------- */
 .award { display: flex; align-items: flex-start; gap: 12px; margin-top: 10px; font-size: 0.9375rem; line-height: 1.45; max-width: 36em; }
 .award strong { font-weight: 700; }
-.award__more { font-weight: 600; color: var(--text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; white-space: nowrap; }
-.award__more:hover { text-decoration-thickness: 2px; }
+.award__link { font-weight: 700; color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.award__link:hover { color: var(--accent-hover); }
 .award__icon { flex: none; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: #FBE6DC; }
 .award__icon svg { width: 18px; height: 18px; fill: none; stroke: #8A3410; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .pills { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
@@ -378,3 +378,11 @@ a { color: inherit; }
   .prize__visual { padding: 56px 40px; }
   .prize__visual picture { width: min(100%, 380px); }
 }
+
+/* ---------- Marque blanche ---------- */
+.agency { margin-top: 56px; display: grid; gap: 20px; align-items: center; padding: 28px; border: 1px solid var(--line); border-left: 2px solid var(--accent); border-radius: var(--radius); }
+.agency__text { font-family: var(--font-head); font-weight: 500; font-size: clamp(1.35rem, 3.2vw, 1.8rem); line-height: 1.25; letter-spacing: -0.02em; }
+.agency__text strong { font-weight: 700; }
+.agency__btn { justify-self: start; min-height: 50px; font-size: 1.05rem; }
+.agency--end { margin-top: 72px; }
+@media (min-width: 900px) { .agency { grid-template-columns: 1fr auto; gap: 48px; padding: 34px 40px; } }
