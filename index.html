@@ -11,6 +11,27 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10.5l5-3v9l-5-3"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6L13 3z"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h4M9 13h6M9 17h6"/></symbol>
+      <symbol id="i-form" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.2"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15z"/><path d="M10 21h4"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11.5V16c0 1.5 2.2 3 5 3s5-1.5 5-3v-4.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    </defs>
+  </svg>
   <a class="skip" href="#contenu">Aller au contenu</a>
 
   <header class="nav">
@@ -43,7 +64,7 @@
       <div class="container hero__grid">
         <div class="hero__text">
           <h1>Libérez-vous de la tyrannie de la perte de temps <span class="accent">avec l’IA</span></h1>
-          <p class="lead">Je repère les tâches les plus chronophages et je les confie à l’IA. Vos salariés se concentrent sur ce qui compte et vos clients sont plus satisfaits.</p>
+          <p class="lead">Vos salariés se concentrent sur ce qui compte et vos clients sont plus satisfaits.</p>
           <div class="hero__actions">
             <a class="btn" href="https://calendly.com/cairesolutions/30min">Réserver mon audit gratuit <span aria-hidden="true">→</span></a>
             <a class="btn btn--ghost" href="#offre">Voir ce que j’automatise</a>
@@ -51,14 +72,14 @@
           <p class="hero__note">30 minutes en visio. Gratuit, sans engagement.</p>
           <figure class="quote">
             <blockquote><p>« Une formatrice excellente, pointue et véritablement experte dans la maîtrise de l’intelligence artificielle. »</p></blockquote>
-            <figcaption><strong>Gentiane P.</strong>, conseillère en investissement immobilier</figcaption>
+            <figcaption><span class="author__name">Gentiane P.</span><span class="author__role">Conseillère en investissement immobilier</span></figcaption>
           </figure>
           <a class="rating" href="https://share.google/LNfGS9671NA6z6R60" target="_blank" rel="noopener noreferrer" aria-label="Lire les avis Google, dans un nouvel onglet">
             <span class="rating__stars" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L10 14.8l-5.2 2.8 1-5.8L1.5 7.7l5.9-.8z"/></svg></span>
             <strong class="rating__score">5/5</strong>
             <span class="rating__count">avis Google</span>
           </a>
-          <p class="award"><span class="award__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v3a5 5 0 0 1-10 0V4zM5 5H3v2a4 4 0 0 0 4 4M19 5h2v2a4 4 0 0 1-4 4M12 12v4M8 20h8M9 16h6v4H9z"/></svg></span>Distinguée à Dubaï en 2025 pour mes automatisations IA en médecine esthétique</p>
+          <p class="award"><span class="award__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v3a5 5 0 0 1-10 0V4zM5 5H3v2a4 4 0 0 0 4 4M19 5h2v2a4 4 0 0 1-4 4M12 12v4M8 20h8M9 16h6v4H9z"/></svg></span><span><strong>Récompensée à Dubaï en 2025</strong> lors d’un award dédié à l’innovation en IA dans l’univers Beauty &amp; Skincare, pour les automatisations conçues pour des cliniques et centres de médecine esthétique.</span></p>
         </div>
 
         <div class="hero__visual">
@@ -79,13 +100,25 @@
       </div>
     </section>
 
-    <!-- CHIFFRES -->
-    <section class="stats" aria-label="En bref">
-      <div class="container stats__inner">
-        <dl class="stats__figures">
-          <div><dt>30 minutes en visio, sans engagement</dt><dd>Audit gratuit</dd></div>
-          <div><dt>pour avoir votre première automatisation en place</dt><dd>15 jours</dd></div>
-        </dl>
+    <!-- ESSENTIEL -->
+    <section class="facts" aria-label="L’essentiel">
+      <div class="container">
+        <ul class="facts__list" role="list">
+          <li class="fact">
+            <span class="fact__icon" aria-hidden="true"><svg class="ico"><use href="#i-video"/></svg></span>
+            <div>
+              <p class="fact__title">Audit gratuit</p>
+              <p class="fact__text">30 minutes en visio, sans engagement</p>
+            </div>
+          </li>
+          <li class="fact">
+            <span class="fact__icon" aria-hidden="true"><svg class="ico"><use href="#i-zap"/></svg></span>
+            <div>
+              <p class="fact__title">15 jours</p>
+              <p class="fact__text">pour avoir votre première automatisation en place</p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -97,11 +130,11 @@
         <div class="reviews">
           <figure class="review">
             <blockquote><p>« Une formatrice excellente, pointue et véritablement experte dans la maîtrise de l’intelligence artificielle. Elle a de plus le don de rendre simple des sujets complexes avec des idées et exemples pertinents et en toute convivialité. »</p></blockquote>
-            <figcaption><strong>Gentiane P.</strong>, conseillère en investissement immobilier</figcaption>
+            <figcaption><span class="author__name">Gentiane P.</span><span class="author__role">Conseillère en investissement immobilier</span></figcaption>
           </figure>
           <figure class="review">
-            <blockquote><p>« L’agence m’a permis de mettre en place l’automatisation dédiée au paiement de mes factures client »</p></blockquote>
-            <figcaption>Avis Google</figcaption>
+            <blockquote><p>« L’agence m’a permis de mettre en place l’automatisation dédiée au paiement de mes factures client. »</p></blockquote>
+            <figcaption><span class="author__name">Client de Flow</span><span class="author__role">Avis Google</span></figcaption>
           </figure>
         </div>
         <a class="rating" href="https://share.google/LNfGS9671NA6z6R60" target="_blank" rel="noopener noreferrer" aria-label="Lire les avis Google, dans un nouvel onglet">
@@ -116,7 +149,7 @@
     <section class="section" id="probleme" aria-labelledby="probleme-titre">
       <div class="container">
         <p class="eyebrow">Concrètement</p>
-        <h2 id="probleme-titre">Chaque semaine, des heures de travail gaspillées sur des tâches que l’IA peut <span class="accent">faire pour vous</span>.</h2>
+        <h2 id="probleme-titre">Chaque semaine, des dizaines d’heures de travail gaspillées sur des tâches que l’IA peut <span class="accent">traiter à votre place</span>.</h2>
         <p class="lead">Un devis est signé : la facture part. Un client tarde à payer : un rappel est envoyé. Un email arrive : il va directement à la bonne personne. C’est ça, une automatisation : vos outils travaillent entre eux, sans que personne ait à y penser.</p>
         <div class="compare">
           <div class="compare__col compare__col--before">
@@ -144,111 +177,67 @@
     <!-- CE QUE J'AUTOMATISE -->
     <section class="section section--line" id="offre" aria-labelledby="offre-titre">
       <div class="container">
-        <p class="eyebrow">Ce que j’automatise</p>
-        <h2 id="offre-titre">Ce que l’IA fait à la place de votre équipe.</h2>
-        <p class="lead">On commence par ce qui vous prend le plus de temps : l’audit sert à l’identifier. Ensuite, je construis l’automatisation avec les outils que vous utilisez déjà.</p>
-        <div class="cards">
-          <article class="card">
-            <h3>Plus personne à relancer à la main</h3>
-            <p>Devis pas signé, pièce manquante, facture en retard : le client reçoit un rappel automatiquement. Plus besoin d’y penser.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>relances · cette semaine</span></div>
-              <div class="mock__body">
-                <table class="mock__table">
-                  <tr><td>Devis</td><td>Sans réponse depuis 5 jours</td><td><b class="st st--ok">Relancé</b></td></tr>
-                  <tr><td>Prospect</td><td>Demande de rappel</td><td><b class="st st--wait">Prévu demain</b></td></tr>
-                  <tr><td>Facture</td><td>Échue depuis 10 jours</td><td><b class="st st--ok">Relancée</b></td></tr>
-                </table>
-              </div>
+        <h2 id="offre-titre">Ce que j’automatise : ce que l’IA fait à votre place</h2>
+        <p class="lead">On commence par identifier les goulots d’étranglement lors de l’audit. Je conçois ensuite une automatisation sur mesure, adaptée à votre fonctionnement.</p>
+        <div class="cases">
+          <article class="case">
+            <div class="flow" role="img" aria-label="Facture en retard, puis Rappel envoyé, puis Client relancé">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-doc"/></svg></span><span>Facture en retard</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-send"/></svg></span><span>Rappel envoyé</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-check"/></svg></span><span>Client relancé</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Plus personne à relancer à la main</h3>
+              <p>Devis pas signé, pièce manquante, facture en retard : le client reçoit un rappel automatiquement. Plus besoin d’y penser.</p>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Des devis et des factures sans rien retaper</h3>
-            <p>Le devis se crée à partir de ce que le client a rempli. La facture part quand la commande est terminée. Vous voyez quand elle est payée.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>documents · envoi automatique</span></div>
-              <div class="mock__body">
-                <ul class="doclist">
-                  <li><span class="doc">Devis</span><span>Créé depuis le formulaire</span><b class="st st--done">Envoyé</b></li>
-                  <li><span class="doc">Facture</span><span>Commande terminée</span><b class="st st--done">Envoyée</b></li>
-                  <li><span class="doc">Paiement</span><span>Reçu, facture soldée</span><b class="st st--wait">Classé</b></li>
-                </ul>
-              </div>
+          <article class="case">
+            <div class="flow" role="img" aria-label="Formulaire rempli, puis Devis créé, puis Facture envoyée">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-form"/></svg></span><span>Formulaire rempli</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-doc"/></svg></span><span>Devis créé</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-send"/></svg></span><span>Facture envoyée</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Des devis et des factures sans rien retaper</h3>
+              <p>Le devis se crée à partir de ce que le client a rempli. La facture part quand la commande est terminée. Vous voyez quand elle est payée.</p>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Une boîte mail qui se trie toute seule</h3>
-            <p>Chaque email est classé et envoyé à la bonne personne. Pour les questions qui reviennent, la réponse est déjà écrite : vous relisez, vous envoyez.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>boîte de réception · triée</span></div>
-              <div class="mock__body">
-                <ul class="inbox">
-                  <li><b class="tag tag--a">Demande de devis</b><span>Transmise au commercial</span></li>
-                  <li><b class="tag tag--b">Question fréquente</b><span>Réponse prête à envoyer</span></li>
-                  <li><b class="tag tag--c">Réclamation</b><span>Priorité haute, à traiter</span></li>
-                </ul>
-              </div>
+          <article class="case">
+            <div class="flow" role="img" aria-label="Email reçu, puis Email classé, puis À la bonne personne">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-mail"/></svg></span><span>Email reçu</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-tag"/></svg></span><span>Email classé</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-user"/></svg></span><span>À la bonne personne</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Une boîte mail qui se trie toute seule</h3>
+              <p>Chaque email est classé et envoyé à la bonne personne. Pour les questions qui reviennent, la réponse est déjà écrite : vous relisez, vous envoyez.</p>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Vos clients ont leur réponse, même la nuit</h3>
-            <p>Sur votre site, par email ou sur WhatsApp, les questions simples sont traitées tout de suite. Si c’est plus compliqué, la demande passe à quelqu’un de votre équipe, avec toute la conversation.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>service client</span></div>
-              <div class="mock__body mock__chat">
-                <p class="bubble bubble--user">Je dois décaler mon rendez-vous, c’est possible ?</p>
-                <p class="bubble bubble--bot">Je transmets votre demande à l’équipe, qui vous répond aujourd’hui.</p>
-                <p class="mock__tag mock__tag--human">Transmis à votre équipe · contexte joint</p>
-              </div>
+          <article class="case">
+            <div class="flow" role="img" aria-label="Question à 23 h, puis Réponse immédiate, puis Relais à l’équipe">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-moon"/></svg></span><span>Question à 23 h</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-chat"/></svg></span><span>Réponse immédiate</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-user"/></svg></span><span>Relais à l’équipe</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Vos clients ont leur réponse, même la nuit</h3>
+              <p>Sur votre site, par email ou sur WhatsApp, les questions simples sont traitées tout de suite. Si c’est plus compliqué, la demande passe à quelqu’un de votre équipe, avec toute la conversation.</p>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Moins de rendez-vous oubliés, plus d’avis Google</h3>
-            <p>Confirmation, rappel la veille, remerciement, demande d’avis : tout part sans que personne y pense.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>parcours client</span></div>
-              <div class="mock__body">
-                <ol class="timeline">
-                  <li><b>J-7</b><span>Confirmation envoyée</span></li>
-                  <li><b>J-1</b><span>Rappel et infos pratiques</span></li>
-                  <li><b>J+1</b><span>Remerciement</span></li>
-                  <li><b>J+3</b><span>Demande d’avis Google</span></li>
-                </ol>
-              </div>
+          <article class="case">
+            <div class="flow" role="img" aria-label="Rendez-vous pris, puis Rappel la veille, puis Avis Google demandé">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-calendar"/></svg></span><span>Rendez-vous pris</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-bell"/></svg></span><span>Rappel la veille</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-star"/></svg></span><span>Avis Google demandé</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Moins de rendez-vous oubliés, plus d’avis Google</h3>
+              <p>Confirmation, rappel la veille, remerciement, demande d’avis : tout part sans que personne y pense.</p>
             </div>
           </article>
-
-          <article class="card">
-            <h3>Une équipe qui sait se servir de l’IA</h3>
-            <p>Je forme vos salariés sur leurs vraies tâches : écrire un email, résumer un compte rendu, préparer une réponse, analyser un tableau. Avec Claude ou ChatGPT.</p>
-            <div class="mock" aria-hidden="true">
-              <div class="mock__bar"><i></i><i></i><i></i><span>atelier · cas pratiques</span></div>
-              <div class="mock__body">
-                <ul class="checklist">
-                  <li>Rédiger une offre commerciale</li>
-                  <li>Résumer un compte rendu de réunion</li>
-                  <li>Préparer des réponses types</li>
-                  <li>Analyser un tableau de ventes</li>
-                </ul>
-              </div>
+          <article class="case">
+            <div class="flow" role="img" aria-label="Tâche du quotidien, puis Équipe formée à l’IA, puis Du temps gagné">
+              <div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-doc"/></svg></span><span>Tâche du quotidien</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node flow__node--auto"><span class="flow__icon"><svg class="ico"><use href="#i-cap"/></svg></span><span>Équipe formée à l’IA</span></div><span class="flow__arrow" aria-hidden="true"></span><div class="flow__node"><span class="flow__icon"><svg class="ico"><use href="#i-clock"/></svg></span><span>Du temps gagné</span></div>
+            </div>
+            <div class="case__body">
+              <h3>Une équipe qui sait se servir de l’IA</h3>
+              <p>Je forme vos salariés sur leurs vraies tâches : écrire un email, résumer un compte rendu, préparer une réponse, analyser un tableau.</p>
             </div>
           </article>
         </div>
-
-        <div class="toolset" id="outils">
-          <div class="toolset__col">
-            <p class="label">Les outils que j’utilise</p>
-            <ul class="pills pills--mine" role="list"><li>Claude</li><li>Claude Code</li><li>ChatGPT</li><li>Make</li><li>n8n</li><li>Zapier</li><li>Voiceflow</li><li>Apify</li><li>Notion</li><li>Stripe</li><li>GitHub</li><li>Cloudflare</li><li>Hostinger</li></ul>
-          </div>
-          <div class="toolset__col">
-            <p class="label">Les outils que vous utilisez déjà</p>
-            <ul class="pills" role="list"><li>Gmail</li><li>Outlook</li><li>Google Agenda</li><li>Google Sheets</li><li>Excel</li><li>HubSpot</li><li>Slack</li><li>WhatsApp Business</li><li>Calendly</li><li>Pennylane</li><li>Qonto</li><li>Shopify</li><li>WordPress</li></ul>
-            <p class="toolset__note">Vous gardez vos habitudes : les automatisations se branchent sur ce que vous avez déjà.</p>
-          </div>
+        <div class="toolrow">
+          <p class="label">Compatible avec vos outils</p>
+          <ul class="pills" role="list"><li>Gmail</li><li>Outlook</li><li>Google Agenda</li><li>Google Sheets</li><li>Excel</li><li>HubSpot</li><li>Slack</li><li>WhatsApp Business</li><li>Calendly</li><li>Pennylane</li><li>Qonto</li><li>Shopify</li><li>WordPress</li></ul>
         </div>
       </div>
     </section>
@@ -262,7 +251,7 @@
           <li class="step"><span class="step__num" aria-hidden="true">1</span><h3>Audit gratuit</h3><p>30 minutes en visio. On identifie les tâches répétitives à faible valeur ajoutée et le temps qu’elles vous prennent.</p></li>
           <li class="step"><span class="step__num" aria-hidden="true">2</span><h3>Stratégie d’automatisation</h3><p>J’établis votre stratégie d’automatisation et ce que vous allez y gagner.</p></li>
           <li class="step"><span class="step__num" aria-hidden="true">3</span><h3>Mise en place</h3><p>Je développe et je teste votre automatisation.</p></li>
-          <li class="step"><span class="step__num" aria-hidden="true">4</span><h3>Formation et suivi</h3><p>Une heure pour former votre équipe. Le mode d’emploi, vos contenus et vos scénarios restent à vous. Puis une heure par mois pour faire un point.</p></li>
+          <li class="step"><span class="step__num" aria-hidden="true">4</span><h3>Formation et suivi</h3><ul class="step__list" role="list"><li>Une heure pour former votre équipe.</li><li>Un mode d’emploi pour faciliter la prise en main.</li><li>Vos contenus et vos scénarios vous appartiennent.</li><li>Une heure par mois pour faire le point et ajuster les automatisations si nécessaire.</li></ul></li>
         </ol>
         <aside class="guarantee guarantee--wide" aria-labelledby="garantie-titre">
           <p class="label">Sans risque</p>
@@ -288,7 +277,7 @@
           </details>
           <details class="faq__item">
             <summary>Mes données sont-elles en sécurité ?</summary>
-            <p>Oui. Vos données passent par Make et n8n, des outils sécurisés et conformes au RGPD. Vos contenus et vos scénarios restent à vous.</p>
+            <p>Oui. Vos données passent par Make et n8n, des outils sécurisés et conformes au RGPD. Vos contenus et vos scénarios vous appartiennent.</p>
           </details>
           <details class="faq__item">
             <summary>En combien de temps ma première automatisation est-elle en place ?</summary>
@@ -321,7 +310,7 @@
           <p>J’automatise les tâches répétitives des TPE et PME et je forme leurs équipes à l’IA. Mon travail : décharger votre équipe de tout ce qu’une machine peut faire, pour qu’elle consacre son temps à ce qui fait grandir votre entreprise. J’utilise Claude, ChatGPT, Make, n8n, Zapier, Voiceflow et Apify.</p>
           <div class="award-card">
             <span class="award__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4h10v3a5 5 0 0 1-10 0V4zM5 5H3v2a4 4 0 0 0 4 4M19 5h2v2a4 4 0 0 1-4 4M12 12v4M8 20h8M9 16h6v4H9z"/></svg></span>
-            <p>En 2025, j’ai été distinguée à Dubaï comme <strong>« Business Leader in AI Beauty and Skincare »</strong>, pour des automatisations IA que j’ai conçues pour des cliniques et des centres de médecine esthétique.</p>
+            <p>En 2025, j’ai été récompensée à Dubaï avec le titre <strong>« Business Leader in AI Beauty and Skincare »</strong>, pour des automatisations IA que j’ai conçues pour des cliniques et des centres de médecine esthétique.</p>
           </div>
           <p>Une seule interlocutrice, de l’audit au suivi.</p>
         </div>
