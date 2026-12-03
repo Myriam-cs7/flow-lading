@@ -164,7 +164,7 @@ a { color: inherit; }
 .hero__text { padding-bottom: 24px; }
 @media (min-width: 900px) { .hero__text { padding-bottom: var(--section); } }
 .hero__grid { display: grid; gap: 56px; }
-.quote { margin: 0 0 12px; padding-left: 20px; border-left: 2px solid #E9B49B; }
+.quote { margin: 0 0 12px; }
 .quote blockquote { margin: 0; font-family: var(--font-head); font-weight: 500; font-size: 1.125rem; line-height: 1.4; letter-spacing: -0.01em; }
 .quote figcaption { margin-top: 8px; display: grid; line-height: 1.35; }
 .author__name { font-size: 0.9375rem; font-weight: 600; color: var(--text); }
@@ -352,7 +352,7 @@ a { color: inherit; }
 .faq { margin-top: 40px; max-width: 820px; border-top: 1px solid var(--line); }
 .faq__item { border-bottom: 1px solid var(--line); }
 .faq__item:last-child { border-bottom: 0; }
-#apropos > .container { border-top: 0; }
+#apropos > .container, #avis > .container { border-top: 0; }
 .faq__item summary {
   list-style: none; cursor: pointer; padding: 20px 44px 20px 0; position: relative;
   font-family: var(--font-head); font-weight: 600; font-size: 1.125rem; line-height: 1.35;
