@@ -397,7 +397,7 @@ a { color: inherit; }
 .btn--dark { background: var(--text); color: #fff; }
 .btn--dark:hover { background: #333; }
 .cta-short { display: none; }
-@media (max-width: 1099px) { .cta-long { display: none; } .cta-short { display: inline; } }
+@media (max-width: 979px) { .cta-long { display: none; } .cta-short { display: inline; } }
 
 /* Page de demande d'audit */
 .ask { padding: 40px 0 88px; }
