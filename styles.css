@@ -393,13 +393,7 @@ a { color: inherit; }
 .prize__agency .agency { margin-top: 0; }
 @media (min-width: 900px) { .agency { grid-template-columns: 1fr auto; gap: 48px; padding: 34px 40px; } }
 
-/* Bouton noir (appel à l'action du menu et formulaire) */
-.btn--dark { background: var(--text); color: #fff; }
-.btn--dark:hover { background: #333; }
-.cta-short { display: none; }
-@media (max-width: 979px) { .cta-long { display: none; } .cta-short { display: inline; } }
-
-/* Page de demande d'audit */
+/* Page de demande de diagnostic */
 .ask { padding: 40px 0 88px; }
 .ask [hidden] { display: none !important; }
 .ask__grid { display: grid; gap: 48px; align-items: start; }
@@ -413,11 +407,13 @@ a { color: inherit; }
 .field input, .field textarea { width: 100%; font: inherit; color: var(--text); background: #fff; border: 1px solid #CFCFCF; border-radius: 12px; padding: 14px 16px; }
 .field textarea { resize: vertical; min-height: 140px; }
 .field textarea::placeholder { color: #6F6F6F; }
+.field input:-webkit-autofill, .field input:-webkit-autofill:hover, .field input:-webkit-autofill:focus, .field textarea:-webkit-autofill { -webkit-box-shadow: 0 0 0 1000px #fff inset; -webkit-text-fill-color: var(--text); caret-color: var(--text); transition: background-color 9999s ease-in-out 0s; }
 .field input:focus, .field textarea:focus { outline: 2px solid var(--text); outline-offset: 1px; border-color: var(--text); }
 .ask__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .ask__submit { justify-self: start; border: 0; cursor: pointer; }
 .ask__submit:disabled { opacity: .6; cursor: default; }
-.ask__status { min-height: 1.4em; font-size: 0.9375rem; }
+.ask__status { font-size: 0.9375rem; }
+.ask__status:empty { display: none; }
 .ask__status--error { color: #B3261E; }
 .ask__legal { font-size: 0.875rem; color: var(--muted); }
 .ask__legal a { color: var(--text); text-underline-offset: 3px; }

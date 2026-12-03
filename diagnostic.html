@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Obtenez votre audit offert · Flow.</title>
-  <meta name="description" content="Décrivez ce qui vous prend du temps : je reviens vers vous pour fixer un audit gratuit de 30 minutes en visio, sans engagement.">
-  <link rel="canonical" href="https://myriamflow.fr/audit.html">
+  <title>Obtenez votre diagnostic offert · Flow.</title>
+  <meta name="description" content="Décrivez ce qui vous prend du temps : je reviens vers vous pour fixer un diagnostic gratuit de 30 minutes en visio, sans engagement.">
+  <link rel="canonical" href="https://myriamflow.fr/diagnostic.html">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261203d">
+  <link rel="stylesheet" href="styles.css?v=20261203e">
 </head>
 <body>
   <header class="nav">
@@ -21,12 +21,12 @@
   <main class="ask">
     <div class="container ask__grid">
       <div class="ask__text">
-        <h1>Obtenez votre audit offert.</h1>
-        <p class="lead">Décrivez-moi ce qui vous prend du temps. Je reviens vers vous pour fixer l’audit.</p>
+        <h1>Obtenez votre diagnostic offert.</h1>
+        <p class="lead">Décrivez-moi ce qui vous prend du temps. Je reviens vers vous pour fixer le diagnostic.</p>
         <ul class="facts__list ask__facts" role="list">
           <li class="fact">
-            <p class="fact__title">Audit gratuit</p>
-            <p class="fact__text">30 minutes en visio, sans engagement</p>
+            <p class="fact__title">30 minutes</p>
+            <p class="fact__text">en visio, gratuit et sans engagement</p>
           </li>
           <li class="fact">
             <p class="fact__title">15 jours</p>
@@ -60,14 +60,14 @@
             <textarea id="message" name="message" rows="5" placeholder="(Vos tâches répétitives, vos outils, le volume : quelques lignes suffisent)"></textarea>
           </div>
           <input class="ask__trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn btn--dark ask__submit" type="submit">Envoyer ma demande</button>
+          <button class="btn ask__submit" type="submit">Envoyer ma demande</button>
           <p class="ask__status" role="status" aria-live="polite"></p>
           <p class="ask__legal">Ces informations servent uniquement à vous répondre. <a href="mentions-legales.html">Mentions légales</a></p>
         </form>
 
         <div class="ask__done" hidden>
           <h2>Merci, votre demande est bien partie.</h2>
-          <p>Je reviens vers vous pour fixer l’audit.</p>
+          <p>Je reviens vers vous pour fixer le diagnostic.</p>
           <a class="link" href="index.html">Retour à l’accueil</a>
         </div>
       </div>
@@ -97,7 +97,7 @@
           company: f.company.value,
           message: f.message.value,
           _honey: f._honey.value,
-          _subject: 'Demande d’audit depuis myriamflow.fr'
+          _subject: 'Demande de diagnostic depuis myriamflow.fr'
         };
         fetch('https://formsubmit.co/ajax/' + ADDRESS, {
           method: 'POST',
