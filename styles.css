@@ -392,3 +392,36 @@ a { color: inherit; }
 .prize__agency { padding-top: 56px; padding-bottom: 72px; }
 .prize__agency .agency { margin-top: 0; }
 @media (min-width: 900px) { .agency { grid-template-columns: 1fr auto; gap: 48px; padding: 34px 40px; } }
+
+/* Bouton noir (appel à l'action du menu et formulaire) */
+.btn--dark { background: var(--text); color: #fff; }
+.btn--dark:hover { background: #333; }
+.cta-short { display: none; }
+@media (max-width: 1099px) { .cta-long { display: none; } .cta-short { display: inline; } }
+
+/* Page de demande d'audit */
+.ask { padding: 40px 0 88px; }
+.ask [hidden] { display: none !important; }
+.ask__grid { display: grid; gap: 48px; align-items: start; }
+.ask__text h1 { max-width: 12ch; text-wrap: balance; }
+.ask__text .lead { margin-top: 24px; }
+.ask__facts { margin-top: 40px; grid-template-columns: 1fr; }
+.ask__form { display: grid; gap: 22px; }
+.ask__row { display: grid; gap: 22px; }
+.field { display: grid; gap: 8px; }
+.field label { font-weight: 500; font-size: 1rem; }
+.field input, .field textarea { width: 100%; font: inherit; color: var(--text); background: #fff; border: 1px solid #CFCFCF; border-radius: 12px; padding: 14px 16px; }
+.field textarea { resize: vertical; min-height: 140px; }
+.field textarea::placeholder { color: #6F6F6F; }
+.field input:focus, .field textarea:focus { outline: 2px solid var(--text); outline-offset: 1px; border-color: var(--text); }
+.ask__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ask__submit { justify-self: start; border: 0; cursor: pointer; }
+.ask__submit:disabled { opacity: .6; cursor: default; }
+.ask__status { min-height: 1.4em; font-size: 0.9375rem; }
+.ask__status--error { color: #B3261E; }
+.ask__legal { font-size: 0.875rem; color: var(--muted); }
+.ask__legal a { color: var(--text); text-underline-offset: 3px; }
+.ask__done { display: grid; gap: 14px; justify-items: start; }
+.ask__done h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+@media (min-width: 560px) { .ask__row { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .ask { padding-top: 72px; } .ask__grid { grid-template-columns: 1fr 1fr; gap: 80px; } }

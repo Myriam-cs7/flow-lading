@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr-FR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Obtenez votre audit offert · Flow.</title>
+  <meta name="description" content="Décrivez ce qui vous prend du temps : je reviens vers vous pour fixer un audit gratuit de 30 minutes en visio, sans engagement.">
+  <link rel="canonical" href="https://myriamflow.fr/audit.html">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261203c">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="wordmark" href="index.html" aria-label="Flow., retour à l’accueil">Flow<span class="wordmark__dot">.</span></a>
+      <a class="link" href="index.html">Retour à l’accueil</a>
+    </div>
+  </header>
+
+  <main class="ask">
+    <div class="container ask__grid">
+      <div class="ask__text">
+        <h1>Obtenez votre audit offert.</h1>
+        <p class="lead">Décrivez-moi ce qui vous prend du temps. Je reviens vers vous pour fixer l’audit.</p>
+        <ul class="facts__list ask__facts" role="list">
+          <li class="fact">
+            <p class="fact__title">Audit gratuit</p>
+            <p class="fact__text">30 minutes en visio, sans engagement</p>
+          </li>
+          <li class="fact">
+            <p class="fact__title">15 jours</p>
+            <p class="fact__text">pour avoir votre première automatisation en place</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="ask__panel">
+        <form class="ask__form" id="demande" novalidate>
+          <div class="field">
+            <label for="nom">Nom<span aria-hidden="true">*</span></label>
+            <input id="nom" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">E-mail<span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="ask__row">
+            <div class="field">
+              <label for="tel">Téléphone</label>
+              <input id="tel" name="phone" type="tel" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="entreprise">Entreprise<span aria-hidden="true">*</span></label>
+              <input id="entreprise" name="company" type="text" autocomplete="organization" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Dites-moi ce qui vous prend du temps</label>
+            <textarea id="message" name="message" rows="5" placeholder="(Vos tâches répétitives, vos outils, le volume : quelques lignes suffisent)"></textarea>
+          </div>
+          <input class="ask__trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn--dark ask__submit" type="submit">Envoyer ma demande</button>
+          <p class="ask__status" role="status" aria-live="polite"></p>
+          <p class="ask__legal">Ces informations servent uniquement à vous répondre. <a href="mentions-legales.html">Mentions légales</a></p>
+        </form>
+
+        <div class="ask__done" hidden>
+          <h2>Merci, votre demande est bien partie.</h2>
+          <p>Je reviens vers vous pour fixer l’audit.</p>
+          <a class="link" href="index.html">Retour à l’accueil</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      var ADDRESS = 'hello@myriamflow.fr';
+      var form = document.getElementById('demande');
+      var done = document.querySelector('.ask__done');
+      var status = form.querySelector('.ask__status');
+      var send = form.querySelector('.ask__submit');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        status.textContent = '';
+        status.className = 'ask__status';
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        send.disabled = true;
+        send.textContent = 'Envoi en cours…';
+        var f = form.elements;
+        var payload = {
+          name: f.name.value,
+          email: f.email.value,
+          phone: f.phone.value,
+          company: f.company.value,
+          message: f.message.value,
+          _honey: f._honey.value,
+          _subject: 'Demande d’audit depuis myriamflow.fr'
+        };
+        fetch('https://formsubmit.co/ajax/' + ADDRESS, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        }).then(function (r) { return r.json(); }).then(function (d) {
+          if (d && (d.success === true || d.success === 'true')) {
+            form.hidden = true;
+            done.hidden = false;
+            done.querySelector('h2').setAttribute('tabindex', '-1');
+            done.querySelector('h2').focus();
+          } else { throw new Error('refus'); }
+        }).catch(function () {
+          send.disabled = false;
+          send.textContent = 'Envoyer ma demande';
+          status.className = 'ask__status ask__status--error';
+          status.textContent = 'Votre demande n’est pas partie. Écrivez-moi directement à ' + ADDRESS + '.';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
