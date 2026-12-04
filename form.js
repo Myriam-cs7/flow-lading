@@ -3,6 +3,20 @@
   var ADDRESS = 'hello@myriamflow.fr';
   var forms = document.querySelectorAll('form[data-formspree]');
 
+  // Lien « Parlons-en » du bloc marque blanche : diagnostic.html?objet=agence
+  // -> objet du mail et champ « objet » prérenseignés pour repérer ces demandes dans Formspree.
+  var objet = '';
+  try { objet = new URLSearchParams(window.location.search).get('objet') || ''; } catch (err) {}
+  if (objet === 'agence') {
+    Array.prototype.forEach.call(forms, function (form) {
+      var subject = form.querySelector('input[name="_subject"]');
+      if (subject) { subject.value = 'Demande agence – marque blanche depuis myriamflow.fr'; }
+      var tag = document.createElement('input');
+      tag.type = 'hidden'; tag.name = 'objet'; tag.value = 'Agence – marque blanche';
+      form.appendChild(tag);
+    });
+  }
+
   Array.prototype.forEach.call(forms, function (form) {
     var panel = form.parentElement;
     var done = panel.querySelector('.ask__done');
