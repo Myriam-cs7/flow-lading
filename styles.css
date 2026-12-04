@@ -303,7 +303,7 @@ a { color: inherit; }
 @media (min-width: 900px) {
   .footer__grid { display: grid; grid-template-columns: 1fr auto; align-items: stretch; gap: 0 48px; }
   .footer__left { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
-  .footer__address { justify-items: end; text-align: right; }
+  .footer__address { justify-self: end; justify-items: start; text-align: left; }
 }
 
 /* ---------- Page mentions légales ---------- */
