@@ -72,10 +72,6 @@ a { color: inherit; }
 .lead { font-size: 1.125rem; color: var(--text); max-width: 34em; margin-top: 24px; }
 @media (min-width: 900px) { .lead { font-size: 1.25rem; } }
 
-/* Adresse en haut de page (défile avec la page, le menu reste collé) */
-.topline address span { white-space: nowrap; }
-.topline address { font-style: normal; text-wrap: balance; font-size: 0.875rem; color: var(--muted); padding-top: 10px; padding-bottom: 10px; }
-
 /* ---------- Navigation ---------- */
 .nav {
   position: sticky; top: 0; z-index: 50;
@@ -295,7 +291,15 @@ a { color: inherit; }
 /* ---------- Pied de page ---------- */
 .footer { border-top: 1px solid var(--line); padding: 48px 0 56px; margin-top: var(--section); }
 .footer__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; }
-.footer__bottom { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 0.9375rem; color: var(--muted); }
+.footer__bottom { margin-top: 28px; display: flex; flex-direction: column; gap: 20px; font-size: 0.9375rem; color: var(--muted); }
+.footer__legal { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.footer__address { font-style: normal; display: grid; gap: 2px; }
+.footer__street span { white-space: nowrap; }
+.footer__mail { color: var(--text); user-select: all; cursor: text; }
+@media (min-width: 900px) {
+  .footer__bottom { flex-direction: row; justify-content: space-between; align-items: flex-start; }
+  .footer__address { text-align: right; }
+}
 .footer__bottom a { color: var(--text); text-underline-offset: 3px; }
 
 /* ---------- Page mentions légales ---------- */
