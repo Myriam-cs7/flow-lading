@@ -395,6 +395,20 @@ a { color: inherit; }
   .marquee__list li { height: 56px; padding: 0 28px 0 0; }
 }
 
+/* ---------- Données et sécurité : trois cartes ---------- */
+#securite h2 { max-width: 24ch; margin-left: auto; margin-right: auto; text-align: center; }
+.trust { display: grid; gap: 16px; margin-top: 44px; }
+.trust__card {
+  display: flex; flex-direction: column; gap: 12px; padding: 32px 28px;
+  border: 1px solid #F4E2D5; border-radius: 26px;
+  background: radial-gradient(120% 70% at 100% 0%, #FFEADB 0%, rgba(255, 234, 219, 0) 62%), #FFFAF6;
+  box-shadow: 0 1px 2px rgba(17, 17, 17, .04), 0 16px 36px -22px rgba(17, 17, 17, .22);
+}
+.trust__ico { width: 34px; height: 34px; margin-bottom: 6px; color: var(--accent); stroke-width: 1.5; }
+.trust__card h3 { font-size: 1.375rem; line-height: 1.2; }
+.trust__card p { margin: 0; color: var(--muted); font-size: 1.0625rem; line-height: 1.5; }
+@media (min-width: 900px) { .trust { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+
 /* ---------- Récompense ---------- */
 .award { display: flex; align-items: flex-start; gap: 12px; margin-top: 40px; font-size: 0.9375rem; line-height: 1.45; max-width: 36em; }
 .award strong { font-weight: 700; }
