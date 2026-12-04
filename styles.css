@@ -434,5 +434,6 @@ a { color: inherit; }
 .ask__legal a { color: var(--text); text-underline-offset: 3px; }
 .ask__done { display: grid; gap: 14px; justify-items: start; }
 .ask__done h2, .ask__done h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.ask__done [tabindex="-1"]:focus, .ask__done [tabindex="-1"]:focus-visible { outline: 0; }
 @media (min-width: 560px) { .ask__row { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .ask { padding-top: 72px; } .ask__grid { grid-template-columns: 1fr 1fr; gap: 80px; } }

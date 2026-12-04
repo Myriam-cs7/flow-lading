@@ -44,9 +44,9 @@
         var badMail = errors.some(function (x) { return x.field === 'email'; });
         fail(badMail
           ? 'Cette adresse e-mail ne semble pas valide. Vérifiez-la et réessayez.'
-          : 'Votre message n’est pas parti. Écrivez-moi directement à ' + ADDRESS + '.');
+          : 'Désolée, votre message n’est pas passé. Écrivez-moi directement à ' + ADDRESS + '.');
       }).catch(function () {
-        fail('Votre message n’est pas parti. Écrivez-moi directement à ' + ADDRESS + '.');
+        fail('Désolée, votre message n’est pas passé. Écrivez-moi directement à ' + ADDRESS + '.');
       });
     });
   });
