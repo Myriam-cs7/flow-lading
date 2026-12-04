@@ -73,8 +73,8 @@ a { color: inherit; }
 @media (min-width: 900px) { .lead { font-size: 1.25rem; } }
 
 /* Adresse en haut de page (défile avec la page, le menu reste collé) */
-.topline address { font-style: normal; font-size: 0.875rem; color: var(--muted); padding-top: 10px; padding-bottom: 10px; }
-@media (max-width: 699px) { .topline__place { display: none; } }
+.topline address span { white-space: nowrap; }
+.topline address { font-style: normal; text-wrap: balance; font-size: 0.875rem; color: var(--muted); padding-top: 10px; padding-bottom: 10px; }
 
 /* ---------- Navigation ---------- */
 .nav {
