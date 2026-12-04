@@ -72,6 +72,10 @@ a { color: inherit; }
 .lead { font-size: 1.125rem; color: var(--text); max-width: 34em; margin-top: 24px; }
 @media (min-width: 900px) { .lead { font-size: 1.25rem; } }
 
+/* Adresse en haut de page (défile avec la page, le menu reste collé) */
+.topline address { font-style: normal; font-size: 0.875rem; color: var(--muted); padding-top: 10px; padding-bottom: 10px; }
+@media (max-width: 699px) { .topline__place { display: none; } }
+
 /* ---------- Navigation ---------- */
 .nav {
   position: sticky; top: 0; z-index: 50;
