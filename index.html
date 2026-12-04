@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="https://myriamflow.fr/assets/partage.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20261204m">
+  <link rel="stylesheet" href="styles.css?v=20261204n">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://myriamflow.fr/#entreprise","name":"Flow","url":"https://myriamflow.fr/","email":"hello@myriamflow.fr","description":"Automatisation et formation à l’IA pour les TPE et PME : relances, devis et factures, tri des emails, service client.","address":{"@type":"PostalAddress","streetAddress":"3 rue Hugo Ely, Les Toits de l’Aune, Bâtiment G","postalCode":"13090","addressLocality":"Aix-en-Provence","addressCountry":"FR"},"hasMap":"https://www.google.com/maps/search/?api=1&query=Flow&query_place_id=ChIJiQjAnBCNyRIRTlllG9ll1JQ","areaServed":"FR","knowsAbout":["automatisation","intelligence artificielle","formation à l’IA"]}</script>
 </head>
 <body>
@@ -326,29 +326,70 @@
           </div>
 
           <div class="contact__panel">
-            <form class="ask__form" id="contact-form" action="https://formspree.io/f/xgaywpav" method="POST" data-formspree aria-labelledby="contact-form-titre">
-              <h3 class="contact__form-title" id="contact-form-titre">Ou écrivez-moi un message</h3>
-              <div class="field">
-                <label for="c-nom">Nom et prénom<span aria-hidden="true">*</span></label>
-                <input id="c-nom" name="name" type="text" autocomplete="name" required>
+            <form class="ask__form" id="contact-form" action="https://formspree.io/f/xgaywpav" method="POST" data-formspree>
+              <div class="group">
+                <h3 class="group__title">Vos coordonnées</h3>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="c-prenom">Prénom<span aria-hidden="true">*</span></label>
+                <input id="c-prenom" name="prenom" type="text" autocomplete="given-name" required>
               </div>
-              <div class="field">
-                <label for="c-email">E-mail<span aria-hidden="true">*</span></label>
-                <input id="c-email" name="email" type="email" autocomplete="email" required>
+                  <div class="field">
+                <label for="c-nom">Nom<span aria-hidden="true">*</span></label>
+                <input id="c-nom" name="nom" type="text" autocomplete="family-name" required>
               </div>
-              <div class="field">
-                <label for="c-message">Message<span aria-hidden="true">*</span></label>
-                <textarea id="c-message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="c-email">E-mail professionnel<span aria-hidden="true">*</span></label>
+                <input id="c-email" name="email" type="email" autocomplete="email" placeholder="vous@entreprise.fr" required>
               </div>
-              <input type="hidden" name="_subject" value="Message depuis myriamflow.fr">
+                  <div class="field">
+                <label for="c-tel">Téléphone <span class="opt">(optionnel)</span></label>
+                <input id="c-tel" name="telephone" type="tel" autocomplete="tel">
+              </div>
+                </div>
+              </div>
+              <div class="group">
+                <h3 class="group__title">Votre entreprise</h3>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="c-entreprise">Entreprise<span aria-hidden="true">*</span></label>
+                <input id="c-entreprise" name="entreprise" type="text" autocomplete="organization" placeholder="Nom de votre entreprise" required>
+              </div>
+                  <div class="field">
+                <label for="c-site">Site web <span class="opt">(optionnel)</span></label>
+                <input id="c-site" name="site_web" type="text" inputmode="url" autocomplete="url" placeholder="entreprise.fr">
+              </div>
+                </div>
+                <div class="field">
+                  <label for="c-salaries">Nombre de salariés<span aria-hidden="true">*</span></label>
+                  <select id="c-salaries" name="salaries" required>
+                    <option value="" selected disabled>Choisir</option>
+                    <option>1 à 2</option><option>3 à 9</option><option>10 à 19</option><option>20 à 49</option><option>50 et plus</option>
+                  </select>
+                </div>
+              </div>
+              <div class="group">
+                <h3 class="group__title">Votre besoin</h3>
+                <div class="field">
+                  <span class="field__label" id="c-besoin-label">Ce qui vous intéresse<span aria-hidden="true">*</span></span>
+                  <div class="pills" role="group" aria-labelledby="c-besoin-label"><label class="pill"><input type="checkbox" name="sujets[]" value="Diagnostic offert"><span>Diagnostic offert</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Automatisation de tâches"><span>Automatisation de tâches</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Formation IA"><span>Formation IA</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Atelier en entreprise"><span>Atelier en entreprise</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Marque blanche (agence)"><span>Marque blanche (agence)</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Autre"><span>Autre</span></label></div>
+                </div>
+                <div class="field">
+                  <label for="c-message">Contexte à partager <span class="opt">(optionnel)</span></label>
+                  <textarea id="c-message" name="contexte" rows="5" placeholder="Vos tâches répétitives, vos outils, vos délais."></textarea>
+                </div>
+              </div>
+              <input type="hidden" name="_subject" value="Demande depuis myriamflow.fr">
               <input class="ask__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <button class="btn ask__submit" type="submit">Envoyer mon message</button>
+              <button class="btn ask__submit" type="submit">Envoyer ma demande</button>
               <p class="ask__status" role="status" aria-live="polite"></p>
               <p class="ask__legal">Vos informations me sont transmises (via Formspree) et servent uniquement à vous répondre. Je les conserve 3 ans au plus. Plus d’infos : <a href="mentions-legales.html">Mentions légales</a></p>
             </form>
 
             <div class="ask__done" hidden>
-              <h3>Merci&nbsp;! Je vous réponds très vite.</h3>
+              <h3>Merci&nbsp;! Je vous écris très vite pour convenir d’un créneau.</h3>
             </div>
           </div>
         </div>
@@ -374,7 +415,7 @@
       </address>
     </div>
   </footer>
-  <script src="form.js?v=20261204h" defer></script>
+  <script src="form.js?v=20261204i" defer></script>
   <script>
     // Ferme le menu mobile après un clic sur un lien
     document.querySelectorAll('.menu__panel a').forEach(function (a) {

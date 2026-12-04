@@ -21,7 +21,7 @@
   <meta name="twitter:image" content="https://myriamflow.fr/assets/partage.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css?v=20261204m">
+  <link rel="stylesheet" href="styles.css?v=20261204n">
 </head>
 <body class="page-short">
   <header class="nav">
@@ -49,34 +49,66 @@
 
       <div class="ask__panel">
         <form class="ask__form" id="demande" action="https://formspree.io/f/xgaywpav" method="POST" data-formspree>
-          <div class="field">
-            <label for="nom">Nom et prénom<span aria-hidden="true">*</span></label>
-            <input id="nom" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="email">E-mail<span aria-hidden="true">*</span></label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="ask__row">
-            <div class="field">
-              <label for="tel">Téléphone</label>
-              <input id="tel" name="phone" type="tel" autocomplete="tel">
-            </div>
-            <div class="field">
-              <label for="entreprise">Entreprise<span aria-hidden="true">*</span></label>
-              <input id="entreprise" name="company" type="text" autocomplete="organization" required>
-            </div>
-          </div>
-          <div class="field">
-            <label for="message">Dites-moi ce qui vous prend du temps</label>
-            <textarea id="message" name="message" rows="5" placeholder="(Vos tâches répétitives, vos outils, le volume : quelques lignes suffisent)"></textarea>
-          </div>
-          <input type="hidden" name="_subject" value="Demande de diagnostic depuis myriamflow.fr">
-          <input class="ask__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button class="btn ask__submit" type="submit">Envoyer ma demande</button>
-          <p class="ask__status" role="status" aria-live="polite"></p>
-          <p class="ask__legal">Vos informations me sont transmises (via Formspree) et servent uniquement à vous répondre. Je les conserve 3 ans au plus. Plus d’infos : <a href="mentions-legales.html">Mentions légales</a></p>
-        </form>
+              <div class="group">
+                <h3 class="group__title">Vos coordonnées</h3>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="d-prenom">Prénom<span aria-hidden="true">*</span></label>
+                <input id="d-prenom" name="prenom" type="text" autocomplete="given-name" required>
+              </div>
+                  <div class="field">
+                <label for="d-nom">Nom<span aria-hidden="true">*</span></label>
+                <input id="d-nom" name="nom" type="text" autocomplete="family-name" required>
+              </div>
+                </div>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="d-email">E-mail professionnel<span aria-hidden="true">*</span></label>
+                <input id="d-email" name="email" type="email" autocomplete="email" placeholder="vous@entreprise.fr" required>
+              </div>
+                  <div class="field">
+                <label for="d-tel">Téléphone <span class="opt">(optionnel)</span></label>
+                <input id="d-tel" name="telephone" type="tel" autocomplete="tel">
+              </div>
+                </div>
+              </div>
+              <div class="group">
+                <h3 class="group__title">Votre entreprise</h3>
+                <div class="ask__row">
+                  <div class="field">
+                <label for="d-entreprise">Entreprise<span aria-hidden="true">*</span></label>
+                <input id="d-entreprise" name="entreprise" type="text" autocomplete="organization" placeholder="Nom de votre entreprise" required>
+              </div>
+                  <div class="field">
+                <label for="d-site">Site web <span class="opt">(optionnel)</span></label>
+                <input id="d-site" name="site_web" type="text" inputmode="url" autocomplete="url" placeholder="entreprise.fr">
+              </div>
+                </div>
+                <div class="field">
+                  <label for="d-salaries">Nombre de salariés<span aria-hidden="true">*</span></label>
+                  <select id="d-salaries" name="salaries" required>
+                    <option value="" selected disabled>Choisir</option>
+                    <option>1 à 2</option><option>3 à 9</option><option>10 à 19</option><option>20 à 49</option><option>50 et plus</option>
+                  </select>
+                </div>
+              </div>
+              <div class="group">
+                <h3 class="group__title">Votre besoin</h3>
+                <div class="field">
+                  <span class="field__label" id="d-besoin-label">Ce qui vous intéresse<span aria-hidden="true">*</span></span>
+                  <div class="pills" role="group" aria-labelledby="d-besoin-label"><label class="pill"><input type="checkbox" name="sujets[]" value="Diagnostic offert"><span>Diagnostic offert</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Automatisation de tâches"><span>Automatisation de tâches</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Formation IA"><span>Formation IA</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Atelier en entreprise"><span>Atelier en entreprise</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Marque blanche (agence)"><span>Marque blanche (agence)</span></label><label class="pill"><input type="checkbox" name="sujets[]" value="Autre"><span>Autre</span></label></div>
+                </div>
+                <div class="field">
+                  <label for="d-message">Contexte à partager <span class="opt">(optionnel)</span></label>
+                  <textarea id="d-message" name="contexte" rows="5" placeholder="Vos tâches répétitives, vos outils, vos délais."></textarea>
+                </div>
+              </div>
+              <input type="hidden" name="_subject" value="Demande de diagnostic depuis myriamflow.fr">
+              <input class="ask__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <button class="btn ask__submit" type="submit">Envoyer ma demande</button>
+              <p class="ask__status" role="status" aria-live="polite"></p>
+              <p class="ask__legal">Vos informations me sont transmises (via Formspree) et servent uniquement à vous répondre. Je les conserve 3 ans au plus. Plus d’infos : <a href="mentions-legales.html">Mentions légales</a></p>
+            </form>
 
         <div class="ask__done" hidden>
           <h2>Merci&nbsp;! Je vous écris très vite pour convenir d’un créneau.</h2>
@@ -103,6 +135,6 @@
     </div>
   </footer>
 
-  <script src="form.js?v=20261204h" defer></script>
+  <script src="form.js?v=20261204i" defer></script>
 </body>
 </html>

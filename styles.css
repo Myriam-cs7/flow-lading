@@ -440,6 +440,21 @@ a { color: inherit; }
 .ask__status--error { color: #B3261E; }
 .ask__legal { font-size: 0.875rem; color: var(--muted); }
 .ask__legal a { color: var(--text); text-underline-offset: 3px; }
+.group { display: grid; gap: 22px; }
+.group + .group { margin-top: 18px; }
+.group__title { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; }
+.field .opt { font-weight: 400; color: var(--muted); }
+.field__label { font-weight: 500; font-size: 1rem; }
+.field select { width: 100%; font: inherit; color: var(--text); background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center; appearance: none; -webkit-appearance: none; border: 1px solid #CFCFCF; border-radius: 12px; padding: 14px 44px 14px 16px; }
+.field select:invalid { color: #6F6F6F; }
+.field select:focus { outline: 2px solid var(--text); outline-offset: 1px; border-color: var(--text); }
+.pills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 2px; }
+.pill { position: relative; cursor: pointer; }
+.pill input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; cursor: pointer; }
+.pill span { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 1px solid #CFCFCF; border-radius: 999px; background: #fff; font-size: 1rem; line-height: 1.2; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.pill:hover span { border-color: var(--text); }
+.pill input:checked + span { background: var(--text); border-color: var(--text); color: #fff; }
+.pill input:focus-visible + span { outline: 2px solid var(--text); outline-offset: 2px; }
 .ask__done { display: grid; gap: 14px; justify-items: start; }
 .ask__done h2, .ask__done h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .ask__done [tabindex="-1"]:focus, .ask__done [tabindex="-1"]:focus-visible { outline: 0; }
