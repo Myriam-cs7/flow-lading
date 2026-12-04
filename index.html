@@ -319,39 +319,9 @@
     <!-- CONTACT -->
     <section class="section section--line" id="contact" aria-labelledby="contact-titre">
       <div class="container">
-        <div class="contact__grid">
-          <div class="contact__text">
-            <h2 id="contact-titre">Réservez votre diagnostic offert.</h2>
-            <p class="lead">Chaque semaine, ce sont des heures de travail en plus que l’IA pourrait faire à votre place. En 30 minutes, on regarde ce qu’on peut optimiser.</p>
-          </div>
-
-          <div class="contact__panel">
-            <form class="ask__form" id="contact-form" action="https://formspree.io/f/xgaywpav" method="POST" data-formspree aria-labelledby="contact-form-titre">
-              <h3 class="contact__form-title" id="contact-form-titre">Ou écrivez-moi un message</h3>
-              <div class="field">
-                <label for="c-nom">Nom et prénom<span aria-hidden="true">*</span></label>
-                <input id="c-nom" name="name" type="text" autocomplete="name" required>
-              </div>
-              <div class="field">
-                <label for="c-email">E-mail<span aria-hidden="true">*</span></label>
-                <input id="c-email" name="email" type="email" autocomplete="email" required>
-              </div>
-              <div class="field">
-                <label for="c-message">Message<span aria-hidden="true">*</span></label>
-                <textarea id="c-message" name="message" rows="5" required></textarea>
-              </div>
-              <input type="hidden" name="_subject" value="Message depuis myriamflow.fr">
-              <input class="ask__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <button class="btn ask__submit" type="submit">Envoyer mon message</button>
-              <p class="ask__status" role="status" aria-live="polite"></p>
-              <p class="ask__legal">Vos informations me sont transmises (via Formspree) et servent uniquement à vous répondre. Je les conserve 3 ans au plus. Plus d’infos : <a href="mentions-legales.html">Mentions légales</a></p>
-            </form>
-
-            <div class="ask__done" hidden>
-              <h3>Merci&nbsp;! Je vous réponds très vite.</h3>
-            </div>
-          </div>
-        </div>
+        <h2 id="contact-titre">Réservez votre diagnostic offert.</h2>
+        <p class="lead">Chaque semaine, ce sont des heures de travail en plus que l’IA pourrait faire à votre place. En 30 minutes, on évalue ce qu’on peut optimiser.</p>
+        <a class="btn contact__btn" href="https://calendly.com/myriamflow/30min">Réserver mon diagnostic offert <span aria-hidden="true">→</span></a>
         <aside class="agency agency--end" aria-label="Marque blanche">
           <p class="agency__text"><strong>Vous êtes une agence&nbsp;?</strong> Je travaille aussi en marque blanche&nbsp;!</p>
           <a class="agency__link" href="diagnostic.html?objet=agence">Contactez-moi <span aria-hidden="true">→</span></a>
@@ -377,7 +347,6 @@
       </address>
     </div>
   </footer>
-  <script src="form.js?v=20261204h" defer></script>
   <script>
     // Ferme le menu mobile après un clic sur un lien
     document.querySelectorAll('.menu__panel a').forEach(function (a) {
