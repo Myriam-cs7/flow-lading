@@ -356,6 +356,44 @@ a { color: inherit; }
 @media (min-width: 980px) { .cases { grid-template-columns: 1fr 1fr; gap: 20px; } .flow__arrow { width: 64px; } .flow__node { font-size: 0.875rem; } }
 .toolrow { margin-top: 48px; display: grid; gap: 14px; }
 
+/* Bandeau d’outils qui défile en boucle : logos gris, sans filets, bords floutés */
+.marquee { position: relative; display: flex; overflow: hidden; }
+.marquee::before, .marquee::after {
+  content: ""; position: absolute; top: 0; bottom: 0; width: 14%; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, var(--bg) 8%, rgba(255, 255, 255, 0));
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent);
+  mask-image: linear-gradient(90deg, #000 30%, transparent);
+}
+.marquee::before { left: 0; }
+.marquee::after { right: 0; transform: scaleX(-1); }
+.marquee__list {
+  list-style: none; margin: 0; padding: 0; flex: none; display: flex;
+  animation: marquee 70s linear infinite;
+}
+.marquee__list li {
+  flex: none; height: 72px; padding: 0 40px; display: flex; align-items: center; gap: 12px; white-space: nowrap;
+  font-family: var(--font-head); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.02em;
+  color: #858585; transition: color .25s ease;
+}
+.tool__ico {
+  flex: none; width: 26px; height: 26px; background-color: currentColor;
+  -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat;
+}
+.marquee__list li:hover { color: var(--text); }
+.marquee:hover .marquee__list { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-100%); } }
+@media (max-width: 599px) {
+  .marquee__list li { height: 60px; padding: 0 28px; font-size: 1.0625rem; gap: 10px; }
+  .tool__ico { width: 22px; height: 22px; }
+  .marquee__list { animation-duration: 56s; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee::before, .marquee::after { display: none; }
+  .marquee__list { animation: none; flex: 1 1 100%; min-width: 0; flex-wrap: wrap; }
+  .marquee__list[aria-hidden="true"] { display: none; }
+  .marquee__list li { height: 56px; padding: 0 28px 0 0; }
+}
 
 /* ---------- Récompense ---------- */
 .award { display: flex; align-items: flex-start; gap: 12px; margin-top: 40px; font-size: 0.9375rem; line-height: 1.45; max-width: 36em; }
