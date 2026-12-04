@@ -101,6 +101,7 @@ a { color: inherit; }
 .btn:hover { background: var(--accent-hover); }
 .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 999px; }
 .btn--nav { min-height: 44px; padding: 0 18px; font-size: 19px; }
+@media (max-width: 599px) { .btn:not(.btn--nav) { font-size: clamp(15px, 4.4vw, 19px); padding: 0 clamp(16px, 5.5vw, 28px); } }
 @media (max-width: 380px) { .btn--nav { padding: 0 14px; } }
 
 .link {
@@ -437,3 +438,14 @@ a { color: inherit; }
 .ask__done [tabindex="-1"]:focus, .ask__done [tabindex="-1"]:focus-visible { outline: 0; }
 @media (min-width: 560px) { .ask__row { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .ask { padding-top: 72px; } .ask__grid { grid-template-columns: 1fr 1fr; gap: 80px; } }
+
+/* Pages courtes : le pied de page reste en bas de l'écran */
+.page-short { min-height: 100vh; display: flex; flex-direction: column; }
+.page-short > main { flex: 1 0 auto; }
+.page-short .footer { margin-top: 0; }
+
+/* Page introuvable */
+.notfound { padding: 72px 0 96px; }
+.notfound h1 { max-width: 14ch; text-wrap: balance; }
+.notfound .lead { margin-top: 24px; }
+.notfound .btn { margin-top: 32px; }
