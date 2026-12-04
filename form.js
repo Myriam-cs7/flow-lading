@@ -1,0 +1,53 @@
+// Envoi des formulaires du site (diagnostic offert et contact) vers Formspree.
+(function () {
+  var ADDRESS = 'hello@myriamflow.fr';
+  var forms = document.querySelectorAll('form[data-formspree]');
+
+  Array.prototype.forEach.call(forms, function (form) {
+    var panel = form.parentElement;
+    var done = panel.querySelector('.ask__done');
+    var status = form.querySelector('.ask__status');
+    var send = form.querySelector('.ask__submit');
+    var label = send.textContent;
+
+    function fail(text) {
+      send.disabled = false;
+      send.textContent = label;
+      status.className = 'ask__status ask__status--error';
+      status.textContent = text;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      status.textContent = '';
+      status.className = 'ask__status';
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      send.disabled = true;
+      send.textContent = 'Envoi en cours…';
+
+      fetch(form.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (d) { return { ok: r.ok, data: d }; });
+      }).then(function (res) {
+        if (res.ok) {
+          form.hidden = true;
+          done.hidden = false;
+          var title = done.querySelector('h2, h3');
+          title.setAttribute('tabindex', '-1');
+          title.focus();
+          return;
+        }
+        var errors = (res.data && res.data.errors) || [];
+        var badMail = errors.some(function (x) { return x.field === 'email'; });
+        fail(badMail
+          ? 'Cette adresse e-mail ne semble pas valide. Vérifiez-la et réessayez.'
+          : 'Votre message n’est pas parti. Écrivez-moi directement à ' + ADDRESS + '.');
+      }).catch(function () {
+        fail('Votre message n’est pas parti. Écrivez-moi directement à ' + ADDRESS + '.');
+      });
+    });
+  });
+})();

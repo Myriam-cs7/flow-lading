@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://myriamflow.fr/diagnostic.html">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261204f">
+  <link rel="stylesheet" href="styles.css?v=20261204g">
 </head>
 <body>
   <header class="nav">
@@ -36,7 +36,7 @@
       </div>
 
       <div class="ask__panel">
-        <form class="ask__form" id="demande" novalidate>
+        <form class="ask__form" id="demande" action="https://formspree.io/f/xgaywpav" method="POST" data-formspree>
           <div class="field">
             <label for="nom">Nom<span aria-hidden="true">*</span></label>
             <input id="nom" name="name" type="text" autocomplete="name" required>
@@ -59,7 +59,8 @@
             <label for="message">Dites-moi ce qui vous prend du temps</label>
             <textarea id="message" name="message" rows="5" placeholder="(Vos tâches répétitives, vos outils, le volume : quelques lignes suffisent)"></textarea>
           </div>
-          <input class="ask__trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <input type="hidden" name="_subject" value="Demande de diagnostic depuis myriamflow.fr">
+          <input class="ask__trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
           <button class="btn ask__submit" type="submit">Envoyer ma demande</button>
           <p class="ask__status" role="status" aria-live="polite"></p>
           <p class="ask__legal">Ces informations servent uniquement à vous répondre. <a href="mentions-legales.html">Mentions légales</a></p>
@@ -74,50 +75,6 @@
     </div>
   </main>
 
-  <script>
-    (function () {
-      var ADDRESS = 'hello@myriamflow.fr';
-      var form = document.getElementById('demande');
-      var done = document.querySelector('.ask__done');
-      var status = form.querySelector('.ask__status');
-      var send = form.querySelector('.ask__submit');
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        status.textContent = '';
-        status.className = 'ask__status';
-        if (!form.checkValidity()) { form.reportValidity(); return; }
-        send.disabled = true;
-        send.textContent = 'Envoi en cours…';
-        var f = form.elements;
-        var payload = {
-          name: f.name.value,
-          email: f.email.value,
-          phone: f.phone.value,
-          company: f.company.value,
-          message: f.message.value,
-          _honey: f._honey.value,
-          _subject: 'Demande de diagnostic depuis myriamflow.fr'
-        };
-        fetch('https://formsubmit.co/ajax/' + ADDRESS, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify(payload)
-        }).then(function (r) { return r.json(); }).then(function (d) {
-          if (d && (d.success === true || d.success === 'true')) {
-            form.hidden = true;
-            done.hidden = false;
-            done.querySelector('h2').setAttribute('tabindex', '-1');
-            done.querySelector('h2').focus();
-          } else { throw new Error('refus'); }
-        }).catch(function () {
-          send.disabled = false;
-          send.textContent = 'Envoyer ma demande';
-          status.className = 'ask__status ask__status--error';
-          status.textContent = 'Votre demande n’est pas partie. Écrivez-moi directement à ' + ADDRESS + '.';
-        });
-      });
-    })();
-  </script>
+  <script src="form.js?v=20261204f" defer></script>
 </body>
 </html>

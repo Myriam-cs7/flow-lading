@@ -287,6 +287,9 @@ a { color: inherit; }
 /* ---------- Contact ---------- */
 #contact h2 { max-width: 18ch; font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 800; }
 .contact__btn { margin-top: 32px; }
+.contact__grid { display: grid; gap: 56px; align-items: start; }
+.contact__form-title { font-size: 1.25rem; font-weight: 700; }
+@media (min-width: 900px) { .contact__grid { grid-template-columns: 1fr 1fr; gap: 80px; } }
 
 /* ---------- Pied de page ---------- */
 .footer { background: var(--text); color: #fff; padding: 64px 0; margin-top: var(--section); }
@@ -407,7 +410,7 @@ a { color: inherit; }
 
 /* Page de demande de diagnostic */
 .ask { padding: 40px 0 88px; }
-.ask [hidden] { display: none !important; }
+.ask__form[hidden], .ask__done[hidden] { display: none !important; }
 .ask__grid { display: grid; gap: 48px; align-items: start; }
 .ask__text h1 { max-width: 12ch; text-wrap: balance; }
 .ask__text .lead { margin-top: 24px; }
@@ -421,7 +424,7 @@ a { color: inherit; }
 .field textarea::placeholder { color: #6F6F6F; }
 .field input:-webkit-autofill, .field input:-webkit-autofill:hover, .field input:-webkit-autofill:focus, .field textarea:-webkit-autofill { -webkit-box-shadow: 0 0 0 1000px #fff inset; -webkit-text-fill-color: var(--text); caret-color: var(--text); transition: background-color 9999s ease-in-out 0s; }
 .field input:focus, .field textarea:focus { outline: 2px solid var(--text); outline-offset: 1px; border-color: var(--text); }
-.ask__trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ask__trap { display: none !important; }
 .ask__submit { justify-self: start; border: 0; cursor: pointer; }
 .ask__submit:disabled { opacity: .6; cursor: default; }
 .ask__status { font-size: 0.9375rem; }
@@ -430,6 +433,6 @@ a { color: inherit; }
 .ask__legal { font-size: 0.875rem; color: var(--muted); }
 .ask__legal a { color: var(--text); text-underline-offset: 3px; }
 .ask__done { display: grid; gap: 14px; justify-items: start; }
-.ask__done h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.ask__done h2, .ask__done h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
 @media (min-width: 560px) { .ask__row { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .ask { padding-top: 72px; } .ask__grid { grid-template-columns: 1fr 1fr; gap: 80px; } }
